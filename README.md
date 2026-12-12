@@ -1,145 +1,76 @@
-# Hi there! I'm Kush 👋✨
+# Kush Ambekar
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=40&duration=2500&pause=800&color=00FF88&center=true&vCenter=true&width=800&height=100&lines=Full+Stack+Developer+%E2%9A%A1;AI+%26+Blockchain+Enthusiast+%F0%9F%A4%96;Problem+Solver+%F0%9F%9A%80;Code+Architect+%F0%9F%8F%97%EF%B8%8F" alt="Typing SVG" />
-  
-  <div style="background: linear-gradient(45deg, #ff006e, #8338ec, #3a86ff, #06ffa5); background-size: 400% 400%; animation: gradientShift 3s ease infinite; padding: 20px; border-radius: 15px; margin: 20px 0; box-shadow: 0 0 50px rgba(255, 0, 110, 0.5);">
-    <h2 style="color: white; text-shadow: 0 0 20px rgba(255, 255, 255, 0.8); font-family: 'Orbitron', monospace; margin: 0;">🔥 CODING THE FUTURE, ONE COMMIT AT A TIME 🔥</h2>
-  </div>
-</div>
+**Building at [DoubleTick](https://doubletick.io). Tech enthusiast and builder on the side.**
 
-## 🌟 About Me
+React · Node.js · Python · Swift · LLM integrations
 
-```javascript
-const kush = {
-    role: "Full Stack Developer & Tech Innovator",
-    passions: ["Web Development", "AI/ML", "Blockchain", "Healthcare Tech"],
-    currentFocus: "Building scalable solutions that make a difference",
-    philosophy: "Code with purpose, innovate with impact",
-    lifeGoal: "Transform ideas into reality through technology"
-};
+At work I build AI-powered tools where sales and engineering meet; outside it, the personal systems I use every day.
+I started on the business-development side, so most of what I build begins with a real workflow someone is stuck in.
 
-console.log("Welcome to my digital playground! 🚀");
-```
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## 🛠️ Technology Arsenal
+## Featured
 
-<div align="center">
+### Nutrition OS + Health Sync
+`SwiftUI` `TypeScript` `Hono` `Postgres` `MCP` `Groq` · 🔒 private
 
-### Languages & Frameworks
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-### Tools & Platforms
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+A personal health system I use every day: a SwiftUI iPhone app on top of a TypeScript server.
 
-</div>
+- Reads Apple Watch HRV, resting heart rate, sleep stages and workouts, and computes its own Strain, Recovery and Sleep scores
+- Logs meals by text, voice, photo or a scanned nutrition label, and every number records where it came from
+- Workout logger with progression targets and a tappable body map of weekly sets per muscle
+- Nudges fired by what happens (a long gap, falling behind pace, after a workout), not by the clock
+- Reachable from Claude through a remote MCP server with OAuth 2.1, and from WhatsApp and Siri
 
-## 🚀 Featured Projects
+### Decision Engine
+`React` `Express` `MongoDB` `Redis + BullMQ` `Groq · Llama 3.3 70B` · [Live demo](https://decision-engine-pied.vercel.app) · 🔒 code private
 
-### 🔐 **Proofly** – *Tamper-Proof Evidence Vault*
-> **Immutable, Verifiable & Court-Ready Digital Evidence**
-- 🌐 **Tech Stack**: `React Node.js' 'Solidity' 'Polygon' 'IPFS' 'Web3`
-- 🎯 **Impact**: Prevents digital evidence tampering and strengthens legal admissibility
-- 📱 **Features**: File hashing, blockchain timestamping, AI metadata extraction, chain-of-custody tracking, QR-based sharing
-- 🔗 [View Project](https://proofly-suite-nstf.vercel.app/)
+An AI decision-intelligence app: structure a decision, simulate scenarios, get a recommendation, then learn from how it turned out.
 
-### 🏥 **Gramin Arogya** - *Telemedicine Platform*
-> **Bridging Healthcare Gaps in Rural Communities**
-- 🌐 **Tech Stack**: `Next.js` `MongoDB` `AI Integration`
-- 🎯 **Impact**: Connecting rural communities with healthcare providers
-- 📱 **Features**: Low bandwidth optimization, trust-building mechanisms, resource management
-- 🔗 [View Project](https://github.com/Kush5429/Gramin-Arogya)
+- Scoring and simulation engines, with MongoDB aggregation pipelines that surface patterns such as category success rates and factor bias
+- Background jobs on BullMQ and Redis; JWT auth, rate limiting and per-user data isolation
+- Records input, AI output and real outcome as labelled JSONL for future fine-tuning
+- Guided demo mode with a decision-personality radar chart
 
-### 🤖 **AI Meeting Minutes Generator**
-> **Intelligent Meeting Documentation**
-- 🧠 **Tech Stack**: `Next.js` `Google Gemini API` `Assembly AI`
-- ⚡ **Features**: Audio-to-text conversion, structured minute generation
-- 🎨 **UI**: Clean, responsive design with Tailwind CSS
-- 🔗 [View Project](https://github.com/Kush5429/AI-Meeting-Minutes-Generator-Using-Gemini)
+## More I've built
 
-### 🔒 **Evidence Protection System**
-> **Blockchain-Powered Security**
-- ⛓️ **Tech Stack**: `Blockchain` `JavaScript` `MongoDB`
-- 🛡️ **Purpose**: Secure evidence management for legal systems
-- 👥 **Users**: Both civilians and officers interface
-- 🔗 [View Project](https://github.com/Kush5429/Evidence-Protection-System-using-Blockchain)
+Private repos, so a quick summary instead of links.
 
-### 🛬 **Aircraft Control System**
-> **Safety-Critical Engineering**
-- 🎛️ **Tech Stack**: `C` `8051 Microcontroller` `Keil`
-- ⚡ **Features**: Real-time control, fail-safe mechanisms, sensor monitoring
-- 🔧 **Specialty**: Landing gear deployment system
-- 🔗 [View Project](https://github.com/Kush5429/Control-System-For-Lowering-An-Aircraft-Undercarriage)
+| Project | What it does | Stack |
+|---|---|---|
+| **Sales Intelligence Hub** | Internal sales-enablement platform for DoubleTick: product docs, pricing, demo library and an AI sales assistant behind role-based access | React 19, Vercel serverless, MongoDB, JWT |
+| **Quotation Generator** | Client-facing PDF quotations for DoubleTick plans and add-ons | React, Vite |
+| **Trend Intelligence Engine** | Pulls signals from Reddit, Hacker News, GitHub, Product Hunt, Stack Overflow, dev.to and Google Trends, then scores and clusters them to spot rising topics | Node.js, Express, React, Recharts |
+| **SotSuite CRM** | CRM with subscription billing, SMS and email outreach, and AI assistance | FastAPI, MongoDB, React, Stripe, Twilio, OpenAI |
+| **Proofly** · [demo](https://proofly-suite-nstf.vercel.app/) | Tamper-proof evidence vault: hashes files, stores them on IPFS and seals the hash on Polygon, with PDF certificates and QR verification | React, Solidity, Hardhat, IPFS |
+| **Client storefronts** | Storefronts and landing pages for jewellery and retail businesses | React, Next.js |
 
-## 📊 GitHub Analytics
+## Earlier open-source work
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kush5429&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kush5429&layout=compact&theme=tokyonight"/>
-</div>
+- [Gramin Arogya](https://github.com/Kush5429/Gramin-Arogya): telemedicine for rural communities, with doctor allocation and multilingual support
+- [AI Meeting Minutes Generator](https://github.com/Kush5429/AI-Meeting-Minutes-Generator-Using-Gemini): audio or text to structured minutes with Gemini and AssemblyAI
+- [Evidence Protection System](https://github.com/Kush5429/Evidence-Protection-System-using-Blockchain): blockchain evidence portal for civilians and officers
+- [Document Analysis LLM](https://github.com/Kush5429/document_analysis_llm): OCR plus LLM summaries of PDFs and images in Streamlit
+- [Aircraft Undercarriage Control](https://github.com/Kush5429/Control-System-For-Lowering-An-Aircraft-Undercarriage): 8051 landing-gear controller with fail-safes
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kush5429&theme=tokyonight" alt="GitHub Streak"/>
-</div>
+## Activity
 
-## 🙇🏻 Current Focus Areas
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Kush5429&theme=dark&hide_border=true&background=0D1117" />
+  <img src="https://streak-stats.demolab.com/?user=Kush5429&hide_border=true" alt="Kush's GitHub contribution streak" />
+</picture>
 
-```python
-class KushTechJourney:
-    def __init__(self):
-        self.exploring = [
-            "Advanced AI/ML implementations",
-            "Blockchain applications in healthcare",
-            "Microservices architecture",
-            "Cloud-native development"
-        ]
-        self.building = [
-            "Next-gen healthcare platforms",
-            "AI-powered productivity tools",
-            "Decentralized applications"
-        ]
-        self.learning = [
-            "Deep Learning frameworks",
-            "Advanced system design"
-        ]
-    
-    def get_current_mission(self):
-        return "Creating technology that makes a meaningful impact"
-```
+## Contact
 
-## 🎯 What Drives Me
-
-- 🤖 **AI for Good**: Building intelligent systems that solve real-world problems  
-- 🌍 **Open Source**: Contributing to the global developer community
-- 📚 **Continuous Learning**: Always exploring new technologies and methodologies
-
-## 🤝 Let's Connect!
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kush-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kush5429)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kushambekar@gmail.com)
-
-</div>
-
-## 💀💭 SLAYER WISDOM
-
-<div align="center" style="background: linear-gradient(135deg, #0a0a0a, #1a1a1a); padding: 30px; border-radius: 15px; margin: 20px 0; border: 2px solid #ff0000; box-shadow: 0 0 30px rgba(255, 0, 0, 0.3);">
-  
-> *"Against all the evil that Hell can conjure, all the wickedness that mankind can produce, we will send unto them... only you. Rip and tear, until it is done."*
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kush5429&color=blue&style=flat-square&label=Profile+Views" alt="Profile Views"/>
-</div>
+[LinkedIn](https://www.linkedin.com/in/kush-profile) · [Email](mailto:kushambekar@gmail.com)
