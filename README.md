@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:8338EC,50:3A86FF,100:06FFA5&animation=twinkling&text=Kush%20Ambekar&fontColor=ffffff&fontSize=60&fontAlignY=35&desc=Coding%20the%20future,%20one%20commit%20at%20a%20time&descAlignY=58&descSize=18" width="100%" alt="Kush Ambekar: coding the future, one commit at a time" />
+<img src="assets/banner.svg" width="100%" alt="Kush Ambekar: coding the future, one commit at a time" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2800&pause=900&color=3A86FF&center=true&vCenter=true&width=640&height=50&lines=Building+at+DoubleTick+%E2%9A%A1;AI+tools+where+sales+meets+engineering+%F0%9F%A4%96;Tech+enthusiast+%26+builder+on+the+side+%F0%9F%9A%80" alt="Building at DoubleTick. AI tools where sales meets engineering. Tech enthusiast and builder on the side." />
 
@@ -13,6 +13,12 @@ I started on the business-development side, so most of what I build begins with 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kushambekar@gmail.com)
 
 </div>
+
+## 🔨 Now building
+
+- 🍎 **Nutrition OS + Health Sync**: v4 just shipped; next up, recovery metrics of my own that go beyond what Whoop and Bevel offer
+- ✍️ **The Frequency**: my weekly Substack on tech, AI and the stories worth stopping for, plus a research engine that finds them
+- 🏢 **At DoubleTick**: AI tooling that helps the sales team quote, pitch and close faster
 
 ## 🛠️ Tech stack
 
@@ -96,6 +102,11 @@ Private repos, so a quick summary instead of links.
 <div align="center">
 
 <img src="https://streak-stats.demolab.com/?user=Kush5429&theme=tokyonight&hide_border=true" alt="Kush's GitHub contribution streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kush5429/Kush5429/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kush5429/Kush5429/output/snake.svg" alt="A snake eating Kush's GitHub contribution graph" />
+</picture>
 
 </div>
 
