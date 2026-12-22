@@ -2,14 +2,14 @@
 
 <img src="assets/banner.svg" width="100%" alt="Kush Ambekar: coding the future, one commit at a time" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2800&pause=900&color=3A86FF&center=true&vCenter=true&width=640&height=50&lines=Building+at+DoubleTick+%E2%9A%A1;AI+tools+where+sales+meets+engineering+%F0%9F%A4%96;Tech+enthusiast+%26+builder+on+the+side+%F0%9F%9A%80" alt="Building at DoubleTick. AI tools where sales meets engineering. Tech enthusiast and builder on the side." />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2800&pause=900&color=3A86FF&center=true&vCenter=true&width=640&height=50&lines=Building+at+DoubleTick+%E2%9A%A1;WhatsApp%2C+integrations+%26+AI+automation+%F0%9F%A4%96;Tech+enthusiast+%26+builder+on+the+side+%F0%9F%9A%80" alt="Building at DoubleTick. WhatsApp, integrations and AI automation. Tech enthusiast and builder on the side." />
 
 **Building at [DoubleTick](https://doubletick.io). Tech enthusiast and builder on the side.**
 
-At work I build AI-powered tools where sales and engineering meet; outside it, the personal systems I use every day.<br/>
+At work I help businesses run sales and support on WhatsApp: integrations, automations and AI chat and voice flows. Outside it, I build the personal systems I use every day.<br/>
 I started on the business-development side, so most of what I build begins with a real workflow someone is stuck in.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kush-profile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kush-ambekar-11a08a230/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kushambekar@gmail.com)
 
 </div>
@@ -18,7 +18,7 @@ I started on the business-development side, so most of what I build begins with 
 
 - 🍎 **Nutrition OS + Health Sync**: v4 just shipped; next up, recovery metrics of my own that go beyond what Whoop and Bevel offer
 - ✍️ **The Frequency**: my weekly Substack on tech, AI and the stories worth stopping for, plus a research engine that finds them
-- 🏢 **At DoubleTick**: AI tooling that helps the sales team quote, pitch and close faster
+- 🏢 **At DoubleTick**: WhatsApp Business API setups, integrations and AI chat and voice automations for SMB and enterprise customers
 
 ## 🛠️ Tech stack
 
@@ -82,8 +82,6 @@ Private repos, so a quick summary instead of links.
 
 | Project | What it does | Stack |
 |---|---|---|
-| 📊 **Sales Intelligence Hub** | Internal sales-enablement platform for DoubleTick: product docs, pricing, demo library and an AI sales assistant behind role-based access | React 19, Vercel serverless, MongoDB, JWT |
-| 🧾 **Quotation Generator** | Client-facing PDF quotations for DoubleTick plans and add-ons | React, Vite |
 | 📈 **Trend Intelligence Engine** | Pulls signals from Reddit, Hacker News, GitHub, Product Hunt, Stack Overflow, dev.to and Google Trends, then scores and clusters them to spot rising topics | Node.js, Express, React, Recharts |
 | 💼 **SotSuite CRM** | CRM with subscription billing, SMS and email outreach, and AI assistance | FastAPI, MongoDB, React, Stripe, Twilio, OpenAI |
 | 🔐 **Proofly** · [demo](https://proofly-suite-nstf.vercel.app/) | Tamper-proof evidence vault: hashes files, stores them on IPFS and seals the hash on Polygon, with PDF certificates and QR verification | React, Solidity, Hardhat, IPFS |
