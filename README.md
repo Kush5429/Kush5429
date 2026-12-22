@@ -6,7 +6,7 @@
 
 **Building at [DoubleTick](https://doubletick.io). Tech enthusiast and builder on the side.**
 
-At work I help businesses run sales and support on WhatsApp: integrations, automations and AI chat and voice flows. Outside it, I build the personal systems I use every day.<br/>
+At work I help businesses run sales and support on WhatsApp: onboarding, integrations with tools like Shopify and Zoho, and chatbot journeys built in DoubleTick's no-code builder. Outside it, I build the personal systems I use every day.<br/>
 I started on the business-development side, so most of what I build begins with a real workflow someone is stuck in.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kush-ambekar-11a08a230/)
@@ -18,7 +18,7 @@ I started on the business-development side, so most of what I build begins with 
 
 - 🍎 **Nutrition OS + Health Sync**: v4 just shipped; next up, recovery metrics of my own that go beyond what Whoop and Bevel offer
 - ✍️ **The Frequency**: my weekly Substack on tech, AI and the stories worth stopping for, plus a research engine that finds them
-- 🏢 **At DoubleTick**: WhatsApp Business API setups, integrations and AI chat and voice automations for SMB and enterprise customers
+- 🏢 **At DoubleTick**: WhatsApp Business API onboarding, Shopify and Zoho integrations, and no-code chatbot journeys for SMB and enterprise customers
 
 ## 🛠️ Tech stack
 
