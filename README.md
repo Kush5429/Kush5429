@@ -17,7 +17,7 @@ I started on the business-development side, so most of what I build begins with 
 ## 🔨 Now building
 
 - 🍎 **Nutrition OS + Health Sync**: v4 just shipped; next up, recovery metrics of my own that go beyond what Whoop and Bevel offer
-- ✍️ **The Frequency**: my weekly Substack on tech, AI and the stories worth stopping for, plus a research engine that finds them
+- ✍️ **[The Frequency](https://ambekarkush.substack.com)**: my Substack, where I write occasionally on tech, AI and culture, plus a research engine that finds them
 - 🏢 **At DoubleTick**: WhatsApp Business API onboarding, Shopify and Zoho integrations, and no-code chatbot journeys for SMB and enterprise customers
 
 ## 🛠️ Tech stack
